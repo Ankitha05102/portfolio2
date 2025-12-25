@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankitha | Portfolio</title>
+
+<style>
+/* ---------- BACKGROUND ANIMATION ---------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(-45deg, #0f172a, #1f2937, #2563eb, #9333ea);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #e5e7eb;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ---------- PARTICLES ---------- */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+}
+
+/* ---------- CONTENT ---------- */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+h1, h2 {
+    color: #ffffff;
+}
+
+.skills span {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PARTICLES -->
+<div id="particles-js"></div>
+
+<header>
+    <h1>Ankitha</h1>
+    <p>Technical Engineer | Backend & Web Support</p>
+    <p>📞 +91 8660140367 | 📧 ankithadevadiqa2002@gmail.com</p>
+</header>
+
+<section>
+    <h2>Career Objective</h2>
+    <div class="card">
+        <p>
+            To leverage my technical skills and problem-solving abilities in a dynamic organization,
+            contribute to innovative projects, and grow through continuous learning.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+        <span>PHP</span>
+        <span>SQL</span>
+        <span>Python</span>
+        <span>Java</span>
+        <span>WordPress</span>
+        <span>Backend Development</span>
+        <span>Hosting & DNS</span>
+        <span>Google Workspace</span>
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <div class="card">
+        <h3>Technical Engineer – UnityCx</h3>
+        <p>June 2024 – Present</p>
+        <ul>
+            <li>Handled escalated tickets using Pega & Genesys Cloud</li>
+            <li>Improved website performance by 20%</li>
+            <li>Automated hosting tasks using PHP</li>
+            <li>Resolved WordPress & eCommerce issues</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <p><strong>Microstrip Patch Antenna (2.4–2.5 GHz)</strong></p>
+        <p><strong>Dual Polarized Antenna for 6G (25–45 GHz)</strong></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Ankitha | Portfolio</p>
+</footer>
+
+<!-- PARTICLES SCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#ffffff" },
+    size: { value: 3 },
+    move: { speed: 1 },
+    line_linked: {
+        enable: true,
+        opacity: 0.3
+    }
+  }
+});
+</script>
+
+</body>
+</html>
